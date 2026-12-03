@@ -71,7 +71,7 @@ const affiliates = [
 
 const reveal = {
   hidden: { opacity: 0, y: 24 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.65, ease: 'easeOut' } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.65 } },
 }
 
 function App() {
